@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+- First year Engineering student
+- ⚡ Newton-meter
+- 🔭 Astrophile
+- 💬 Still figuring my life
+- 🐍 Learning one step at a time
+
 <!--
 **julianabustillo/julianabustillo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
