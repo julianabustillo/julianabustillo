@@ -3,8 +3,9 @@
 - First year Engineering student
 - ⚡ Newton-meter
 - 🔭 Astrophile
-- 💬 Still figuring my life
+- 💬 Still figuring out my life
 - 🐍 Learning one step at a time
+- 🔍 Finding my nerd interests again
 
 <!--
 **julianabustillo/julianabustillo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
